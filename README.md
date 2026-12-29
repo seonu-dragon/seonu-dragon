@@ -11,8 +11,6 @@
 | [toss-autotrade](https://github.com/seonu-dragon/toss-autotrade) | 토스증권 Open API로 국내·미국 ETF를 규칙대로 리밸런싱 | Python |
 | [kiwoom-etf-autotrade](https://github.com/seonu-dragon/kiwoom-etf-autotrade) | 국내 ETF 듀얼 모멘텀. 룩어헤드를 걷어 내고 과최적화를 검증한 기록 | Python, 키움 Open API+ |
 | [disclosure-analyst](https://github.com/seonu-dragon/disclosure-analyst) | DART 공시를 근거와 함께 답하는 에이전트 | Python |
-| [signvoice](https://github.com/seonu-dragon/signvoice) | 지문자를 음성으로 바꾸는 온디바이스 AI 장갑, 팀 프로젝트 | ESP32, TensorFlow Lite |
-| [macro-asset-allocation](https://github.com/seonu-dragon/macro-asset-allocation) | 거시지표로 비중을 조절하는 ETF 자산배분 모델, 팀 프로젝트 | Python |
 
 ## 비공개 프로젝트
 
